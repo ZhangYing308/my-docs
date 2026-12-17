@@ -16,3 +16,5 @@
 - [API参考](api.md)
 
 本页面用于验证GitHub Actions自动部署。
+<!-- 验证自动部署：2026-12-17 -->
+本页面已通过 GitHub Actions 自动构建并部署到 gh-pages 分支。

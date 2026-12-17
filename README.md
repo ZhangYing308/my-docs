@@ -30,7 +30,7 @@ mkdocs build      # 生成静态文件到 site 目录
 
 推送 main 分支后，GitHub Actions 读取 `.github/workflows/deploy.yml`，自动安装 MkDocs、执行 `mkdocs build`，并将 `site` 目录发布到 `gh-pages` 分支。
 
-网站地址：https://GitHub用户名.github.io/my-docs/
+网站地址：https://zhangying308.github.io/my-docs/
 
 ## 作者
 

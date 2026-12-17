@@ -3,6 +3,10 @@ site_description: 基于MkDocs构建的课程实践网站
 
 theme:
   name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.top
 
 nav:
   - 首页: index.md
